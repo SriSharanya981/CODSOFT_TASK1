@@ -1,38 +1,48 @@
+# Number Guessing Game – Java
 
-# CODSOFT Task 1 - Number Guessing Game
+## Project Overview
+A Number Guessing Game developed using Java. The application allows users to guess a randomly generated number between 1 and 100.
 
-## Project Description
-This is a simple Java-based Number Guessing Game.
-The computer generates a random number between 1 and 100,
-and the user has to guess the correct number.
+This project includes both a console-based version and a graphical user interface built using Java Swing.
 
 ## Features
-- Random number generation
-- User input using Scanner
-- Maximum 7 attempts
-- Too high and too low hints
-- Score calculation
-- Multiple rounds
-- Replay option
+
+- Random number generation.
+- Number guessing between 1 and 100.
+- Higher and lower hints.
+- Maximum seven attempts.
+- Score calculation.
+- Input validation.
+- Restart game option.
+- Interactive graphical dashboard.
 
 ## Technologies Used
 - Java
-- Visual Studio Code
+- Java Swing
+- Java AWT
+- Random Class
+- Event Handling
 
 ## How to Run
 
-1. Open the project folder in VS Code.
-2. Open the terminal.
-3. Compile the program:
+### Console Version
+```bash
+javac NumberGame.java
+java NumberGame
+```
 
-   javac NumberGame.java
+### GUI Version
+```bash
+javac NumberGameGUI.java
+java NumberGameGUI
+```
 
-4. Run the program:
-
-   java NumberGame
+## Learning Outcomes
+- Understanding Java fundamentals.
+- Using conditional statements and loops.
+- Working with the Random class.
+- Developing graphical applications using Java Swing.
+- Handling button events and user input.
 
 ## Internship
-CODSOFT Java Development Internship
-
-## Task
-Task 1 - Number Game
+CODSOFT Java Programming Internship – Task 1.
